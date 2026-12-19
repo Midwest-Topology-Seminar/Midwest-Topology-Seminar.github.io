@@ -1,0 +1,94 @@
+main { position:relative;padding-top:0px }
+#home main { position:relative;padding-top:0px !important }
+main #content {
+    margin-top: 0rem;
+}
+
+.bg-none .text a:not(.button),a { color: #005381 }
+
+.site-header .season{color:#000;font-size:1rem;margin-bottom:0;margin-top:1.25rem;text-transform:uppercase}
+.site-header .title {margin-top:0; margin-bottom:.5rem}
+
+#iu-campus {
+    display: inline;
+}
+
+#branding-bar h1, #branding-bar #iu-campus {
+    line-height: 2.8125rem;
+    font-size: 1.125rem;
+}
+
+#branding-bar h1 .show-on-tablet, #branding-bar h1 .show-on-mobile, #branding-bar #iu-campus .show-on-tablet, #branding-bar #iu-campus .show-on-mobile {
+    font-size: 1.0625rem;
+}
+
+@media only screen and (min-width:64em){
+    main { padding-top:50px}
+    #home main { position:relative;padding-top:50px !important }
+    .belt ul.social { text-align: left; }
+    #branding-bar h1, #branding-bar #iu-campus { line-height:3.375rem; }
+}
+
+a.sametext, a.hotelname  {
+    color: inherit !important;
+    text-decoration: none;
+}
+a.hotelname {
+    text-weight: bold;
+}
+
+a.sametext span, a.hotelname span {
+    color: #005381 !important;
+    text-decoration: underline;
+    text-weight: normal;
+}
+
+
+.belt-nav li { display: block; padding-left:2rem}
+.belt-nav li::after { display:none; }
+.belt-nav a {padding:0;}
+
+.center { text-align:center;}
+.unittag {
+    font-style: italic;
+}
+.bg-gray, .bg-gray h1, .bg-gray h2, .bg-gray h3, .bg-gray h4, .bg-gray h5 {
+    color: #000 !important;
+}
+
+div.participants p {
+    padding-left: 3rem;
+    text-indent: -1.5rem;
+}
+
+@media screen and (max-width: 40em){
+    .belt { text-align:center;}
+    .belt-nav li { padding-left:0}
+}
+
+h2.date {
+  font-size: 1.6875rem;
+}
+
+.belt {
+    color: #fff;
+}
+
+.belt h1 {                                                                                                                                                                                 border-bottom: 1px solid;                                                                                                                                                              color: #fff;                                                                                                                                                                           font-size: 1.125rem;                                                                                                                                                                   line-height: 36px;                                                                                                                                                                 }
+
+.belt h5 {
+    border-bottom: 1px solid;
+    color: #fff;
+    line-height: 36px;
+}
+
+.belt a {
+    color: #eee;
+}
+
+@media print {
+  .pagebreak { page-break-before: always; }
+  .screen { display: none; }
+  div.row { margin-top: 2em; }
+  div.organizers li { display: inline; }
+}
